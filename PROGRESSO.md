@@ -1,4 +1,3 @@
-
 # Registro de progresso — Estudos TI
 
 ## 1. Contexto e objetivos
@@ -157,9 +156,23 @@
 - [x] Criação do PROGRESSO.md.
 - [x] Criação do README.md.
 - [x] Criação do .gitignore.
-- [ ] Primeiro commit.
-- [ ] Conexão com o repositório remoto.
-- [ ] Primeiro push para o GitHub.
+- [x] Revisão das alterações com git diff --cached e git diff --cached --stat.
+- [x] Navegação e saída do visualizador do Git (q).
+- [x] Conceito de commit, root commit e hash.
+- [x] git commit -m.
+- [x] Primeiro commit: chore: configura estrutura inicial do projeto.
+- [x] Conceito de branch e introdução ao merge.
+- [x] git branch.
+- [x] git branch -m main.
+- [x] Configuração da branch principal main.
+- [x] git remote add origin.
+- [x] git remote -v.
+- [x] Conexão com o repositório remoto.
+- [x] Conceito de upstream.
+- [x] git push -u origin main.
+- [x] Primeiro push para o GitHub.
+- [x] Conceito de git push para os próximos envios.
+- [x] Validação visual da publicação no GitHub (7 de 7 itens).
 
 ### Testes e qualidade
 
@@ -173,9 +186,6 @@
 
 Resultado: 10 de 10 testes aprovados.
 
-2. Seção 4 — Ponto atual dos estudos
-
-
 ## 4. Ponto atual dos estudos
 
 **Última atualização:** 29/12/2026.
@@ -186,24 +196,38 @@ Resultado: 10 de 10 testes aprovados.
 
 **Situação:** conteúdo apresentado, aguardando exercícios e confirmação de aprendizagem.
 
-**Atividade paralela:** configuração inicial do Git e GitHub.
+**Atividade paralela:** configuração inicial do Git e GitHub concluída e validada.
 
-**Etapa atual:** preparação para o primeiro commit.
+**Etapa atual:** salvar, revisar, registrar e enviar a atualização do PROGRESSO.md.
 
-**Estado do projeto:** estrutura organizada e 10 testes funcionais aprovados.
+**Estado do projeto:** estrutura organizada, 10 testes funcionais aprovados, primeiro commit e primeiro push concluídos, publicação validada em 7 de 7 itens.
 
 ### Próximos passos
 
-1. Revisar as alterações com Git.
-2. Preparar os arquivos com git add.
-3. Realizar o primeiro commit.
-4. Configurar a branch principal.
-5. Conectar o repositório local ao GitHub.
-6. Realizar o primeiro push.
-7. Retomar a aula de async/await.
-8. Estudar tratamento de erros com try/catch.
-9. Aplicar os conhecimentos de APIs ao Monitoramento Industrial.
+1. Salvar o PROGRESSO.md atualizado.
+2. Revisar as alterações com git status e git diff.
+3. Preparar o PROGRESSO.md com git add.
+4. Realizar o segundo commit: docs: atualiza progresso da configuração do Git.
+5. Enviar a atualização com git push e conferir o resultado.
+6. Retomar a aula de async/await, corrigindo os exercícios antes de avançar.
+7. Estudar tratamento de erros com try/catch.
+8. Aplicar os conhecimentos de APIs ao Monitoramento Industrial.
 
+### Exercícios pendentes — async/await
+
+```javascript
+async function buscarMaquinas() {
+    let resposta = await fetch("https://jsonplaceholder.typicode.com/todos/1");
+    let dados = await resposta.json();
+    console.log(dados);
+}
+```
+
+1. Por que utilizamos async antes da função?
+2. Qual é a função do primeiro await?
+3. O que a variável resposta armazena?
+4. Por que utilizamos o segundo await antes de resposta.json()?
+5. Qual é a diferença entre async e await?
 
 ## 5. Estrutura do projeto
 
@@ -222,7 +246,14 @@ monitoramento/
 ├── README.md
 └── .gitignore
 ```
+
 As pastas vazias existem localmente, mas ainda não são rastreadas pelo Git.
+
+- Repositório local: `C:\monitoramento`.
+- Repositório remoto público: https://github.com/gabriielcarmodev/monitoramento-industrial
+- Nome do remoto: `origin`.
+- Branch principal: `main`.
+- Upstream: `origin/main`.
 
 ## 6. Funcionalidades desenvolvidas
 
@@ -335,7 +366,6 @@ O assistente deverá:
 - Estrutura inicial de pastas organizada.
 - Registro de progresso elaborado.
 - Aula de async/await aguardando continuidade.
-
 - Criação do PROGRESSO.md concluída.
 - Criação do README.md concluída.
 - Criação do .gitignore concluída.
@@ -344,4 +374,10 @@ O assistente deverá:
 - Monitoramento Industrial testado após reorganização das pastas.
 - Resultado: 10 de 10 testes funcionais aprovados.
 - Projeto preparado para revisão e primeiro commit.
-
+- Revisão dos arquivos preparados para o primeiro commit concluída.
+- Primeiro commit realizado: chore: configura estrutura inicial do projeto.
+- Branch master renomeada para main.
+- Repositório remoto origin configurado e conferido.
+- Primeiro push realizado com sucesso e upstream configurado.
+- Publicação no GitHub conferida pelo estudante: 7 de 7 itens aprovados.
+- Registro de progresso atualizado para refletir a configuração concluída; segundo commit e envio desta atualização ainda pendentes.
