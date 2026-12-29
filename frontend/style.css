@@ -1,0 +1,50 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    padding: 30px;
+}
+
+h1 {
+    color: blue;
+}
+
+p {
+    color: gray;
+}
+
+/* Situação geral do sistema */
+.status.alerta {
+    color: red;
+    font-weight: bold;
+}
+
+.status.normal {
+    color: green;
+    font-weight: bold;
+}
+
+/* Área dos cartões */
+#painel {
+    background-color: white;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Cartões individuais */
+.maquina {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 180px;
+}
+
+.critica {
+    border-left: 5px solid red;
+}
+
+.normal {
+    border-left: 5px solid green;
+}
+
